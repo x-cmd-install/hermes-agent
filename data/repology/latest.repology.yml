@@ -5,7 +5,7 @@
   visiblename: hermes-agent
   version: 0.23.4
   origversion: 1:0.23.4-alt1
-  status: newest
+  status: outdated
   summary: Locally-run AI agent with tool use, web browsing, and automation
   maintainers:
     - lav@altlinux.org
@@ -14,11 +14,23 @@
   categories:
     - Development/Other
 - repo: aur
+  srcname: python-hermes-agent
+  binname: python-hermes-agent
+  visiblename: python-hermes-agent
+  version: 0.23.5
+  origversion: 0.23.5-1
+  status: newest
+  summary: The self-improving AI agent — creates skills from experience, improves them during use, and runs anywhere
+  maintainers:
+    - wyf9661@aur
+  licenses:
+    - MIT
+- repo: aur
   srcname: hermes-agent
   binname: hermes-agent
   visiblename: hermes-agent
-  version: 0.23.4
-  origversion: 0.23.4-1
+  version: 0.23.5
+  origversion: 0.23.5-1
   status: newest
   summary: Locally-run AI agent with tool use, web browsing, and automation
   maintainers:
@@ -31,24 +43,12 @@
   srcname: hermes-agent-bin
   binname: hermes-agent-bin
   visiblename: hermes-agent-bin
-  version: 0.23.4
-  origversion: 0.23.4-1
+  version: 0.23.5
+  origversion: 0.23.5-1
   status: newest
   summary: Locally-run AI agent with tool use, web browsing, and automation (prebuilt binary, CI-built)
   maintainers:
     - jabla@aur
-  licenses:
-    - MIT
-- repo: aur
-  srcname: python-hermes-agent
-  binname: python-hermes-agent
-  visiblename: python-hermes-agent
-  version: 0.23.4
-  origversion: 0.23.4-1
-  status: newest
-  summary: The self-improving AI agent — creates skills from experience, improves them during use, and runs anywhere
-  maintainers:
-    - wyf9661@aur
   licenses:
     - MIT
 - repo: chromebrew
@@ -92,8 +92,8 @@
   binnames:
     - hermes-agent
   visiblename: hermes-agent
-  version: 0.23.4
-  origversion: 1:0.23.4-1
+  version: 0.23.5
+  origversion: 1:0.23.5-1
   status: newest
   summary: Self-improving AI agent from Nous Research
   maintainers:
