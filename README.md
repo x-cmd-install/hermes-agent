@@ -14,15 +14,15 @@ x install hermes-agent
 
 ## Code insight
 
-Total: **3,835,317** lines of code across **22045** files in the top 5 languages.
+Total: **3,872,330** lines of code across **22385** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 2,447,592 | 140,741 | 488,070 | 12970 |
-| TypeScript | 618,250 | 97,003 | 120,233 | 4169 |
-| Tsx | 322,429 | 32,674 | 54,068 | 1646 |
-| Yaml | 173,660 | 1,673 | 3,630 | 2910 |
-| Json | 159,004 | 0 | 5 | 350 |
+| Python | 2,473,735 | 141,786 | 493,066 | 13179 |
+| TypeScript | 622,933 | 97,436 | 121,213 | 4201 |
+| Tsx | 324,729 | 32,678 | 54,532 | 1652 |
+| Yaml | 175,844 | 1,703 | 3,656 | 3003 |
+| Json | 159,200 | 0 | 5 | 350 |
 
 ## Source
 
@@ -32,31 +32,31 @@ Total: **3,835,317** lines of code across **22045** files in the top 5 languages
 
 ## Release
 
-- **Latest**: `canary.20261130T065826Z-v0.23.5` (2026-11-28)
-- **Last commit**: 2026-11-30
+- **Latest**: `canary.20261201T024413Z-v0.23.5` (2026-11-28)
+- **Last commit**: 2026-12-01
 
 ## Popularity
 
-- **Stars**: 267,107 · **Forks**: 60,719 · **Open issues**: 42,610 · **Contributors**: 5,760
+- **Stars**: 267,465 · **Forks**: 60,854 · **Open issues**: 42,766 · **Contributors**: 5,886
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 24180 · **Open PRs**: 34615 · **Closed issues**: 22570 · **Open issues**: 20040 · **Commits**: 78111
+- **Releases**: 65 · **Merged PRs**: 24556 · **Open PRs**: 34353 · **Closed issues**: 22954 · **Open issues**: 19812 · **Commits**: 79478
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 20 | 3946 | 4496 | 629 | 3874 | 15084 |
-| last60d | 2026-10-01 | 28 | 6691 | 9798 | 1850 | 8080 | 27290 |
-| 90d | 2026-09-01 | 33 | 11426 | 17440 | 5742 | 11487 | 46884 |
-| last180d | 2026-06-03 | 48 | 18673 | 30122 | 15525 | 17826 | 70314 |
-| 360d | 2025-12-05 | 64 | 24073 | 34606 | 22569 | 20037 | 82633 |
-| last720d | 2024-12-10 | 64 | 24082 | 34606 | 22569 | 20037 | 78111 |
+| 30d | 2026-11-01 | 21 | 4256 | 4401 | 710 | 3786 | 16264 |
+| last60d | 2026-10-02 | 29 | 6933 | 9386 | 2018 | 7840 | 28548 |
+| 90d | 2026-09-02 | 34 | 11593 | 17049 | 5911 | 11239 | 48237 |
+| last180d | 2026-06-04 | 49 | 18924 | 29736 | 15747 | 17540 | 71671 |
+| 360d | 2025-12-06 | 65 | 24429 | 34344 | 22953 | 19809 | 83990 |
+| last720d | 2024-12-11 | 65 | 24438 | 34344 | 22953 | 19809 | 79478 |
 
 ## Distribution status
 
-Reported by **10** distros on [repology.org](https://repology.org/project/hermes-agent). **4** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+Reported by **10** distros on [repology.org](https://repology.org/project/hermes-agent). **5** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -71,4 +71,4 @@ Install metadata for hermes-agent lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:41:52Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:19:54Z._
