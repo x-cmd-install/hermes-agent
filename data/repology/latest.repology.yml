@@ -3,8 +3,8 @@
   binnames:
     - hermes-agent
   visiblename: hermes-agent
-  version: 0.23.4
-  origversion: 1:0.23.4-alt1
+  version: 0.23.6
+  origversion: 1:0.23.6-alt1
   status: outdated
   summary: Locally-run AI agent with tool use, web browsing, and automation
   maintainers:
@@ -17,8 +17,8 @@
   srcname: hermes-agent
   binname: hermes-agent
   visiblename: hermes-agent
-  version: 0.23.5
-  origversion: 0.23.5-1
+  version: 1.0.0
+  origversion: 1.0.0-2
   status: newest
   summary: Locally-run AI agent with tool use, web browsing, and automation
   maintainers:
@@ -31,8 +31,8 @@
   srcname: hermes-agent-bin
   binname: hermes-agent-bin
   visiblename: hermes-agent-bin
-  version: 0.23.5
-  origversion: 0.23.5-1
+  version: 1.0.0
+  origversion: 1.0.0-2
   status: newest
   summary: Locally-run AI agent with tool use, web browsing, and automation (prebuilt binary, CI-built)
   maintainers:
@@ -43,8 +43,8 @@
   srcname: python-hermes-agent
   binname: python-hermes-agent
   visiblename: python-hermes-agent
-  version: 0.23.5
-  origversion: 0.23.5-1
+  version: 1.0.0
+  origversion: 1.0.0-1
   status: newest
   summary: The self-improving AI agent — creates skills from experience, improves them during use, and runs anywhere
   maintainers:
@@ -64,9 +64,9 @@
   srcname: misc/hermes-agent
   binname: hermes-agent
   visiblename: misc/hermes-agent
-  version: 0.23.5
+  version: 0.23.6
   origversion: null
-  status: newest
+  status: outdated
   summary: AI agent with built-in learning loop
   maintainers:
     - olivier@freebsd.org
@@ -92,8 +92,8 @@
   binnames:
     - hermes-agent
   visiblename: hermes-agent
-  version: 0.23.5
-  origversion: 1:0.23.5-1
+  version: 1.0.0
+  origversion: 1:1.0.0-1
   status: newest
   summary: Self-improving AI agent from Nous Research
   maintainers:
