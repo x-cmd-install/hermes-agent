@@ -14,16 +14,26 @@
   categories:
     - Development/Other
 - repo: aur
+  srcname: python-hermes-agent
+  binname: python-hermes-agent
+  visiblename: python-hermes-agent
+  version: 1.0.3
+  origversion: 1.0.3-1
+  status: newest
+  summary: The self-improving AI agent — creates skills from experience, improves them during use, and runs anywhere
+  maintainers:
+    - wyf9661@aur
+  licenses:
+    - MIT
+- repo: aur
   srcname: hermes-agent
   binname: hermes-agent
   visiblename: hermes-agent
-  version: 1.0.0
-  origversion: 1.0.0-2
+  version: 1.0.3
+  origversion: 1.0.3-1
   status: newest
   summary: Locally-run AI agent with tool use, web browsing, and automation
   maintainers:
-    - y0ucef@aur
-    - evorster@aur
     - jabla@aur
   licenses:
     - MIT
@@ -31,24 +41,12 @@
   srcname: hermes-agent-bin
   binname: hermes-agent-bin
   visiblename: hermes-agent-bin
-  version: 1.0.0
-  origversion: 1.0.0-2
+  version: 1.0.3
+  origversion: 1.0.3-1
   status: newest
   summary: Locally-run AI agent with tool use, web browsing, and automation (prebuilt binary, CI-built)
   maintainers:
     - jabla@aur
-  licenses:
-    - MIT
-- repo: aur
-  srcname: python-hermes-agent
-  binname: python-hermes-agent
-  visiblename: python-hermes-agent
-  version: 1.0.0
-  origversion: 1.0.0-1
-  status: newest
-  summary: The self-improving AI agent — creates skills from experience, improves them during use, and runs anywhere
-  maintainers:
-    - wyf9661@aur
   licenses:
     - MIT
 - repo: chromebrew
@@ -64,9 +62,9 @@
   srcname: misc/hermes-agent
   binname: hermes-agent
   visiblename: misc/hermes-agent
-  version: 0.23.6
+  version: 1.0.3
   origversion: null
-  status: outdated
+  status: newest
   summary: AI agent with built-in learning loop
   maintainers:
     - olivier@freebsd.org
@@ -92,8 +90,8 @@
   binnames:
     - hermes-agent
   visiblename: hermes-agent
-  version: 1.0.0
-  origversion: 1:1.0.0-1
+  version: 1.0.3
+  origversion: 1:1.0.3-1
   status: newest
   summary: Self-improving AI agent from Nous Research
   maintainers:
