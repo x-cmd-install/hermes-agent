@@ -3,8 +3,8 @@
   binnames:
     - hermes-agent
   visiblename: hermes-agent
-  version: 0.23.6
-  origversion: 1:0.23.6-alt1
+  version: 1.0.6
+  origversion: 1:1.0.6-alt1
   status: outdated
   summary: Locally-run AI agent with tool use, web browsing, and automation
   maintainers:
@@ -17,8 +17,8 @@
   srcname: python-hermes-agent
   binname: python-hermes-agent
   visiblename: python-hermes-agent
-  version: 1.0.3
-  origversion: 1.0.3-1
+  version: 1.0.7
+  origversion: 1.0.7-1
   status: newest
   summary: The self-improving AI agent — creates skills from experience, improves them during use, and runs anywhere
   maintainers:
@@ -29,8 +29,8 @@
   srcname: hermes-agent
   binname: hermes-agent
   visiblename: hermes-agent
-  version: 1.0.3
-  origversion: 1.0.3-1
+  version: 1.0.7
+  origversion: 1.0.7-1
   status: newest
   summary: Locally-run AI agent with tool use, web browsing, and automation
   maintainers:
@@ -41,8 +41,8 @@
   srcname: hermes-agent-bin
   binname: hermes-agent-bin
   visiblename: hermes-agent-bin
-  version: 1.0.3
-  origversion: 1.0.3-1
+  version: 1.0.7
+  origversion: 1.0.7-1
   status: newest
   summary: Locally-run AI agent with tool use, web browsing, and automation (prebuilt binary, CI-built)
   maintainers:
@@ -62,7 +62,7 @@
   srcname: misc/hermes-agent
   binname: hermes-agent
   visiblename: misc/hermes-agent
-  version: 1.0.3
+  version: 1.0.7
   origversion: null
   status: newest
   summary: AI agent with built-in learning loop
@@ -90,9 +90,9 @@
   binnames:
     - hermes-agent
   visiblename: hermes-agent
-  version: 1.0.3
-  origversion: 1:1.0.3-1
-  status: newest
+  version: 1.0.6
+  origversion: 1:1.0.6-1
+  status: outdated
   summary: Self-improving AI agent from Nous Research
   maintainers:
     - bero@lindev.ch
