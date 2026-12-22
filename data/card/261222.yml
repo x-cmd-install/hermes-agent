@@ -1,0 +1,324 @@
+about:
+  description: "The agent that grows with you"
+  license: NOASSERTION
+  homepage: https://hermesagent.com
+  head: 722ffa4
+  archived: false
+  latestVersion: "canary.20261221T065238Z-v1.0.8"
+  latestRelease: "v1.0.8"
+  latestPrerelease: "canary.20261221T065238Z-v1.0.8"
+  collectedAt: 2026-12-22T06:40:42Z
+timeline:
+  created: 2025-07-22
+  lastCommit: 2026-12-22
+  lastVersion: 2026-12-21
+  lastRelease: 2026-12-20
+  lastPrerelease: 2026-12-21
+popularity:
+  star: 275296
+  watcher: 1043
+  fork: 62975
+  release: 80
+  contributor: 6471
+  pullRequest: 126805
+  issue: 46695
+language:
+  Python: 164860151
+  TypeScript: 68526097
+  JavaScript: 4017147
+  CSS: 1406575
+  Shell: 922951
+  MDX: 797293
+  PowerShell: 667007
+  TeX: 434546
+  Rust: 308900
+  Nix: 280170
+  HTML: 197087
+  BibTeX Style: 156486
+  DIGITAL Command Language: 53589
+  Dockerfile: 45084
+  Objective-C: 16350
+  C: 10890
+  Just: 9357
+  C#: 8902
+  AutoHotkey: 8830
+  Go Template: 2740
+  Batchfile: 1145
+  Makefile: 1054
+  Roff: 864
+  Io: 529
+  Ruby: 230
+  Perl: 140
+  BitBake: 95
+  C++: 87
+  Berry: 83
+  Charity: 71
+  Erlang: 64
+  xBase: 56
+  NewLisp: 45
+  QMake: 25
+  LOLCODE: 17
+  Common Lisp: 16
+  RenderScript: 14
+  Standard ML: 13
+  Nu: 10
+  IL Assembly: 9
+totalBytes: 242734719
+recent:
+  last30d:
+    since: 2026-11-22
+    release: 30
+    mergedPR: 3932
+    openPR: 4822
+    closedIssue: 980
+    openIssue: 4075
+    commit: 15189
+  last60d:
+    since: 2026-10-23
+    release: 37
+    mergedPR: 8261
+    openPR: 8408
+    closedIssue: 2109
+    openIssue: 7844
+    commit: 34257
+  last90d:
+    since: 2026-09-23
+    release: 45
+    mergedPR: 11791
+    openPR: 15047
+    closedIssue: 4287
+    openIssue: 12229
+    commit: 48816
+  last180d:
+    since: 2026-06-25
+    release: 62
+    mergedPR: 21026
+    openPR: 29006
+    closedIssue: 14915
+    openIssue: 18974
+    commit: 84034
+  last360d:
+    since: 2025-12-27
+    release: 80
+    mergedPR: 27779
+    openPR: 35964
+    closedIssue: 24415
+    openIssue: 22276
+    commit: 99247
+  last720d:
+    since: 2025-01-01
+    release: 80
+    mergedPR: 27788
+    openPR: 35964
+    closedIssue: 24415
+    openIssue: 22276
+    commit: 93827
+total:
+  release: 80
+  mergedPR: 27958
+  openPR: 35972
+  closedIssue: 24416
+  openIssue: 22279
+  commit: 93827
+---
+path: /home/runner/.x-repo/github.com/nousresearch/hermes-agent
+collectedAt: 2026-12-22T06:44:02Z
+loc:
+  Python:
+    code: 2830430
+    comments: 151291
+    blanks: 558161
+    files: 14498
+  TypeScript:
+    code: 877600
+    comments: 121751
+    blanks: 165922
+    files: 5499
+  Tsx:
+    code: 508033
+    comments: 42396
+    blanks: 84208
+    files: 2378
+  Yaml:
+    code: 187784
+    comments: 1119
+    blanks: 3373
+    files: 3389
+  Json:
+    code: 164404
+    comments: 0
+    blanks: 5
+    files: 467
+  JavaScript:
+    code: 80122
+    comments: 8258
+    blanks: 6252
+    files: 435
+  Css:
+    code: 31761
+    comments: 5249
+    blanks: 4896
+    files: 103
+  Sh:
+    code: 10560
+    comments: 3639
+    blanks: 1081
+    files: 91
+  PowerShell:
+    code: 9342
+    comments: 2595
+    blanks: 647
+    files: 45
+  Tex:
+    code: 8159
+    comments: 1726
+    blanks: 1023
+    files: 24
+  Rust:
+    code: 6160
+    comments: 632
+    blanks: 620
+    files: 12
+  Nix:
+    code: 3185
+    comments: 2986
+    blanks: 404
+    files: 23
+  Toml:
+    code: 863
+    comments: 539
+    blanks: 47
+    files: 4
+  Html:
+    code: 815
+    comments: 151
+    blanks: 54
+    files: 18
+  Svg:
+    code: 386
+    comments: 12
+    blanks: 4
+    files: 23
+  ObjectiveC:
+    code: 302
+    comments: 26
+    blanks: 20
+    files: 2
+  Dockerfile:
+    code: 295
+    comments: 400
+    blanks: 50
+    files: 4
+  CSharp:
+    code: 220
+    comments: 7
+    blanks: 16
+    files: 2
+  C:
+    code: 210
+    comments: 7
+    blanks: 5
+    files: 2
+  AutoHotKey:
+    code: 172
+    comments: 50
+    blanks: 21
+    files: 1
+  Bash:
+    code: 142
+    comments: 69
+    blanks: 17
+    files: 3
+  Fish:
+    code: 81
+    comments: 19
+    blanks: 11
+    files: 1
+  Xml:
+    code: 47
+    comments: 15
+    blanks: 0
+    files: 1
+  CHeader:
+    code: 31
+    comments: 2
+    blanks: 2
+    files: 1
+  Org:
+    code: 31
+    comments: 5
+    blanks: 0
+    files: 31
+  Makefile:
+    code: 29
+    comments: 0
+    blanks: 7
+    files: 1
+  Batch:
+    code: 14
+    comments: 11
+    blanks: 3
+    files: 1
+  Forth:
+    code: 10
+    comments: 0
+    blanks: 0
+    files: 9
+  Autoconf:
+    code: 8
+    comments: 3
+    blanks: 0
+    files: 8
+  Cpp:
+    code: 7
+    comments: 0
+    blanks: 0
+    files: 7
+  Ini:
+    code: 5
+    comments: 0
+    blanks: 0
+    files: 1
+  Perl:
+    code: 4
+    comments: 2
+    blanks: 0
+    files: 4
+  Bitbake:
+    code: 2
+    comments: 2
+    blanks: 0
+    files: 2
+  LolCode:
+    code: 2
+    comments: 0
+    blanks: 0
+    files: 2
+  Glsl:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  Prolog:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 260265
+    blanks: 101145
+    files: 1555
+  Text:
+    code: 0
+    comments: 1722
+    blanks: 357
+    files: 38
+total:
+  code: 4790926
+  comments: 618124
+  blanks: 937503
+  files: 28687
+---
+
+---
